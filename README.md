@@ -36,16 +36,15 @@ Aplicación Full-Stack construida con **Claude Code** aplicando **Spec-Driven De
 - Modelo base en PostgreSQL/Prisma, autenticación con sesiones seguras (`/api/auth/*`) y validación estricta en frontera con Zod.
 - Suite hermética de pruebas automatizadas con **Vitest** (sin red ni servicios externos) y trazabilidad completa en `specs/`.
 
+### 🎯 KDR Tracker · [Backend](https://github.com/juseser/kdr-tracker-backend) · [Frontend](https://github.com/juseser/kdr-tracker-frontend)
+Aplicación Full-Stack con arquitectura separada en **API REST** y **SPA** para registro de videojuegos, historial de partidas y cálculo automático de **KDR**.
+- **Backend:** Node.js, TypeScript, Express 5, Sequelize, MySQL (relación `1:N` `Game` → `Match`), validación con **Zod** y manejo centralizado de errores.
+- **Frontend y Testing:** React 19, TypeScript, Vite, Tailwind CSS, estado CRUD encapsulado en custom hook (`useMatches`) y pruebas E2E con **Playwright** (flujo CRUD) + prueba visual experimental con `auto-playwright` y DeepSeek.
+
 ### 🔗 [Gestor de Enlaces PRO](https://gestor-enlaces-1.onrender.com/) · [Código](https://github.com/juseser/gestor-enlaces)
 Aplicación Full-Stack para gestión y análisis automático de enlaces mediante Web Scraping.
 - **Backend:** Python (Flask) con Gunicorn y MongoDB Atlas.
 - **Frontend:** React, Vite y Tailwind CSS.
-
-### 🖼️ [GifExpertApp](https://gif-app-practica.netlify.app/) · [Código](https://github.com/juseser/gif-app)
-Aplicación frontend desarrollada con **React** y **Vite** para búsqueda de GIFs por categorías con consumo de API externa y renderizado dinámico.
-
-### 🎬 [Buscador de Películas](https://buscadorpeliculas-sebas.netlify.app) · [Código](https://github.com/juseser/BuscadorPeliculas)
-Buscador de películas en JavaScript con consumo de API externa (**TMDB**) y Fetch API, desplegado en Netlify.
 
 ---
 
@@ -65,6 +64,7 @@ Buscador de películas en JavaScript con consumo de API externa (**TMDB**) y Fet
 ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
 **Desarrollo Asistido por IA e IA Generativa**  
@@ -83,6 +83,7 @@ Buscador de películas en JavaScript con consumo de API externa (**TMDB**) y Fet
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E94E4?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -96,7 +97,7 @@ Buscador de películas en JavaScript con consumo de API externa (**TMDB**) y Fet
 - **Aplicaciones Full-Stack en producción** con Next.js, TypeScript, Node.js, PostgreSQL y Prisma.
 - **Integraciones de pagos y negocio:** Stripe (Checkout, suscripciones, webhooks), REST/SOAP y APIs de terceros.
 - **Pipelines multimodelo con IA generativa:** orquestación con OpenAI API, ElevenLabs, MCP y FFmpeg en entornos Linux/Docker.
-- **Desarrollo asistido por IA con disciplina:** Spec-Driven Development (SDD), contratos verificables y testing automatizado con Vitest.
+- **Desarrollo asistido por IA con disciplina:** Spec-Driven Development (SDD), contratos verificables y testing automatizado con Vitest y Playwright.
 
 ---
 
