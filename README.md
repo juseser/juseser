@@ -31,12 +31,10 @@ Instalador y arquitectura de flujos de desarrollo asistido por IA para **Claude 
 - Especificaciones verificables en formato **EARS** y separación de roles con mínimo privilegio (`coordinator`, `planner`, `implementer`, `reviewer`).
 - Auditoría de puntos ciegos, protección de zonas críticas y cierre de tareas con evidencia verificable.
 
-<!-- Descomentar cuando PassVault esté público en GitHub:
-### 🎟️ [PassVault — Plataforma de Venta de Pases Digitales](https://github.com/juseser/PassVault)
-Aplicación Full-Stack con **Next.js (App Router), React, TypeScript, Tailwind CSS, Zod, Prisma y PostgreSQL**.
-- Autenticación segura, control de acceso por roles y pasarela de pagos con **Stripe Checkout**.
-- Borrado lógico (`soft-delete`) para integridad contable y suite de pruebas automatizadas con **Vitest**.
--->
+### 🎟️ [PassVault — Plataforma de Venta de Pases y Recursos Digitales](https://github.com/juseser/passvault) *(En desarrollo)*
+Aplicación Full-Stack construida con **Claude Code** aplicando **Spec-Driven Development (SDD)** sobre **Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Zod 4, Prisma 6, PostgreSQL y Stripe**.
+- Modelo base en PostgreSQL/Prisma, autenticación con sesiones seguras (`/api/auth/*`) y validación estricta en frontera con Zod.
+- Suite hermética de pruebas automatizadas con **Vitest** (sin red ni servicios externos) y trazabilidad completa en `specs/`.
 
 ### 🔗 [Gestor de Enlaces PRO](https://gestor-enlaces-1.onrender.com/) · [Código](https://github.com/juseser/gestor-enlaces)
 Aplicación Full-Stack para gestión y análisis automático de enlaces mediante Web Scraping.
